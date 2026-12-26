@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Tooling caches / test outputs
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+test-output/
+eval/out/
+eval/synthetic/
+
+# ShotSearch runtime data: the index contains the text of your screenshots.
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+models/
+.fastembed_cache/
+
+# Your real eval set stays private; only the template is committed.
+eval/real/images/
+eval/real/eval.json
+
+# Local config (may contain your folder paths)
+config.toml
+
+# Commit these incrementally - not in first push
+README.md
+DECISIONS.md
+docs/
+eval/
+tests/
+scripts/
+.github/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
